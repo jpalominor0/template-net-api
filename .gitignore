@@ -1,0 +1,72 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+*/bin/
+*/obj/
+
+# NuGet
+*.nupkg
+# The packages folder can be ignored because of PackageReference
+packages/
+project.lock.json
+
+# Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# User-specific files
+*.local
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+*.pid
+*.seed
+*.pid.lock
+
+# Test results
+TestResults/
+*.trx
+
+# DotCover, NCrunch, Coverage
+*.coverage
+*.coveragexml
+*.ncrunch*
+_ReSharper*/
+*.DotSettings.user
+
+# Generated files
+*.GlobalUsings.g.cs
+*.AssemblyInfo.cs
+*.g.cs
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets
+secrets.json
+*.usersecrets
+
+# Azure
+.env
+
+# Ignore build output folders at solution level
+**/bin/
+**/obj/
+
+# Preserve any project-specific files intentionally tracked (remove these entries if you need them tracked)
+# appsettings.json
+# appsettings.Development.json
